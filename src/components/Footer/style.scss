@@ -4,21 +4,32 @@
   display: flex;
   justify-content: center;
   overflow: hidden;
-  background: #000; 
   margin-top: 60px;
+  background: #000;
 
-  &__image {
-    display: block;
+  &__logo {
+    flex-shrink: 0;
     width: 100%;
     max-width: 1440px;
-    height: auto;
-  }
-}
 
-@media (max-width: 768px) {
-  .footer__image {
-    width: auto;
-    max-width: none;
-    height: 120px; 
+    picture,
+    img,
+    svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    @include mobile {
+      width: auto;
+      max-width: none;
+
+      img,
+      svg {
+        width: auto;
+        max-width: none;
+        height: 120px;
+      }
+    }
   }
 }
