@@ -1,0 +1,17 @@
+@use "../../styles/variables" as *;
+
+.tag {
+  padding: 3px 30px;
+  border-radius: 10px;
+  background: $primary;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+
+  @include mobile {
+    padding: 2px 20px;
+    border-radius: 5px;
+    font-size: 10px;
+  }
+}

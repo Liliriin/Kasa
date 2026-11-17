@@ -1,0 +1,21 @@
+@use "../../styles/variables" as *;
+
+.rating {
+  display: flex;
+  gap: 4px;
+
+  &__star {
+    width: 30px;
+    height: 30px;
+    fill: $empty;
+
+    @include mobile {
+      width: 15px;
+      height: 15px;
+    }
+
+    &--full {
+      fill: $primary;
+    }
+  }
+}
